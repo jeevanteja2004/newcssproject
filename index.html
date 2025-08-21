@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BudgetBuddy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <aside class="sidebar">
+    <h2>BudgetBuddy</h2>
+    <nav>
+      <a href="#" class="active">Dashboard</a>
+      <a href="#">Categories</a>
+      <a href="#">Reports</a>
+      <a href="#">Settings</a>
+    </nav>
+  </aside>
+
+  <main class="main">
+    <header class="header">
+      <div class="balance">
+        <p>Total Balance</p>
+        <h1>₹58,420</h1>
+      </div>
+      <div class="profile">
+        <span>JT</span>
+      </div>
+    </header>
+
+    <section class="cards">
+      <div class="card">
+        <p>Total Spent</p>
+        <h2>₹21,780</h2>
+      </div>
+      <div class="card">
+        <p>Savings %</p>
+        <h2>34%</h2>
+      </div>
+      <div class="card">
+        <p>Top Category</p>
+        <h2>Food</h2>
+      </div>
+    </section>
+
+    <section class="content">
+      <div class="chart">
+        <h3>Expenses Overview</h3>
+        <div class="bars">
+          <div style="height:70%"></div>
+          <div style="height:40%"></div>
+          <div style="height:60%"></div>
+          <div style="height:30%"></div>
+          <div style="height:80%"></div>
+        </div>
+      </div>
+
+      <div class="transactions">
+        <h3>Transactions</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Category</th>
+              <th>Amount</th>
+              <th>Type</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>21 Aug</td><td>Food</td><td>₹450</td><td>Expense</td></tr>
+            <tr><td>20 Aug</td><td>Salary</td><td>₹40,000</td><td>Income</td></tr>
+            <tr><td>19 Aug</td><td>Transport</td><td>₹200</td><td>Expense</td></tr>
+            <tr><td>18 Aug</td><td>Bills</td><td>₹1,200</td><td>Expense</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="breakdown">
+      <h3>Spending Breakdown</h3>
+      <div class="bar-row">
+        <span>Food</span>
+        <div class="bar"><div style="width:70%"></div></div>
+        <span>₹8,200</span>
+      </div>
+      <div class="bar-row">
+        <span>Transport</span>
+        <div class="bar"><div style="width:40%"></div></div>
+        <span>₹4,300</span>
+      </div>
+      <div class="bar-row">
+        <span>Bills</span>
+        <div class="bar"><div style="width:55%"></div></div>
+        <span>₹6,100</span>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>
